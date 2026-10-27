@@ -159,3 +159,4 @@ export PATH=/home/sama/.opencode/bin:$PATH
 
 # pipx installs
 export PATH=/home/sama/.local/bin:$PATH
+export PATH="$HOME/.terragrunt/bin:$PATH"
