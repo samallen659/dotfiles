@@ -1,2 +1,3 @@
 .config/nvim/spell/
 .kube/cache/
+.config/gh/hosts.yml

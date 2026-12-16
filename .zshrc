@@ -152,7 +152,7 @@ alias scripts="cd $SCRIPTS"
 alias dotfiles="cd ~/.dotfiles"
 
 alias tff="tmux new -c \$(fd --type d | fzf)"
-alias cat="/usr/bin/batcat"
+alias cat="/usr/bin/batcat -p"
 
 # opencode
 export PATH=/home/sama/.opencode/bin:$PATH
